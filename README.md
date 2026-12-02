@@ -2,5 +2,11 @@
 Laboratorio práctico de administración Ubuntu Server (SSH) y gestión de tickets ITSM en Jira Service Management.
 
 ### Estructura en Jira
-- ** Soporte (ITSM/SLA)**: atención a incidencias y seguimiento con usuario final(`SOP-1`).
-- ** Proyect IT helpdesk (kanban)**: gestión interna de infraestructura, red y acceso SSH(`KAN-1` a `KAN-4`).
+- **Soporte (ITSM/SLA):** atención a incidencias y seguimiento con usuario final(`SOP-1`).
+- **Proyect IT helpdesk (kanban):** gestión interna de infraestructura, red y acceso SSH(`KAN-1` a `KAN-4`).
+
+## Información de referencia del Servidor 
+- **Sistema operativo:** Nombre de ISO (UBUNTU) (`KAN-1`).
+- **Puerto activo:** N° de puerto (2222) (`KAN-1`).
+- **Redirección NAT:** host `127.0.0.1` puerto `2222` -> Ubuntu ( `10.0.2.15`  ) puerto `22` (`KAN-1`).
+- **Llaves existentes:**  `Ed25519` en el host Windows 11 (`kevin@DESKTOP-IUL2M0P`) , se configuró la clave pública en `/home/lab-server/.ssh/authorized_keys` en formato Unix con permisos adecuados (`700 en ~/.ssh y 600 en authorized_keys`) y se verificó el inicio de sesión automático sin contraseña hacia `lab-server@127.0.0.1` en el puerto `2222` (`KAN-2`).
