@@ -10,3 +10,4 @@ Laboratorio práctico de administración Ubuntu Server (SSH) y gestión de ticke
 - **Puerto activo:** N° de puerto (2222) (`KAN-1`).
 - **Redirección NAT:** host `127.0.0.1` puerto `2222` -> Ubuntu ( `10.0.2.15`  ) puerto `22` (`KAN-1`).
 - **Llaves existentes:**  `Ed25519` en el host Windows 11 (`kevin@DESKTOP-IUL2M0P`) , se configuró la clave pública en `/home/lab-server/.ssh/authorized_keys` en formato Unix con permisos adecuados (`700 en ~/.ssh y 600 en authorized_keys`) y se verificó el inicio de sesión automático sin contraseña hacia `lab-server@127.0.0.1` en el puerto `2222` (`KAN-2`).
+- **Configuración SSH:** Se definió el alias `lab-server` apuntando al entorno local y a la llave `ed25519` previamente configurada: Host `lab-server` HostName `127.0.0.1` User `lab-server` Port `2222` IdentityFile `~/.ssh/id_ed25519` (`KAN-3`).
