@@ -1,0 +1,53 @@
+# Laboratorio-linux-ssh-itsm
+
+La finalidad de este laboratorio es documentar el avance y la evolución de Kevin David Martínez Malagón en el entorno de Jira en cuanto a la gestión de tickets y el seguimiento documental, así como la aplicación práctica del conocimiento en el ámbito de la tecnología y las telecomunicaciones.
+
+Al realizar este laboratorio empezamos con un proceso logístico **empezando por:**
+
+- **Acondicionamiento de equipos:**
+  Al referirnos por acondicionamiento de equipos damos por entendido que necesitamos tener listas las imágenes `ISO` de los equipos a utilizar y los aplicativos necesarios para iniciar dicha labor.
+
+- **Entorno anfitrión (Host):**
+  Equipo principal ejecutando `Windows 11`, configurado con los aplicativos de gestión (`Jira`) y la terminal `PowerShell` para la administración remota.
+
+- **Virtualización y Servidor:**
+  Despliegue de una máquina virtual en `VirtualBox` utilizando la imagen ISO de `Ubuntu Server`, preparando la infraestructura base para el laboratorio.
+
+## Configuración y Flujo Técnico
+
+Una vez alistados los equipos y entornos, se procede con la configuración del servidor y la gestión de incidencias:
+
+- **Conexión remota (`SSH`):**
+  Configuración y validación de acceso remoto desde Windows hacia Ubuntu Server (registrado en Jira como **KAN-1**, estado **Resuelta**, prioridad **Low**, asignado e informado por **Kevin david Martinez malagon**):
+  - Se verificó el cliente `SSH` en Windows.
+  - Se activó `openssh-server` en Ubuntu (`10.0.2.15:22`).
+  - Se corrigió el reenvío de puertos en VirtualBox de `222` a `2222` sobre `127.0.0.1`.
+  - Se validó la conexión remota desde la terminal.
+
+- **Autenticación con llaves SSH (`Ed25519`):**
+  Configuración de acceso automático sin contraseña desde Windows 11 hacia Ubuntu Server (registrado en Jira como **KAN-2**, estado **Resuelta**, prioridad **Medium**, asignado e informado por **Kevin david Martinez malagon**):
+  - Se generó el par de llaves criptográficas `Ed25519` en el host Windows 11 (`kevin@DESKTOP-IUL2M0P`).
+  - Se transfirió y configuró la llave pública en `/home/lab-server/.ssh/authorized_keys` en formato Unix.
+  - Se asignaron los permisos de seguridad correspondientes (`700` en `~/.ssh` y `600` en `authorized_keys`).
+  - Se verificó el inicio de sesión automático sin contraseña hacia `lab-server@127.0.0.1` en el puerto `2222`.
+
+- **Simplificación de acceso SSH (`~/.ssh/config`):**
+  Configuración de alias local en Windows 11 para estandarizar y agilizar la conexión administrativa hacia Ubuntu Server (registrado en Jira como **KAN-3**, estado **Resuelta**, prioridad **Low**, asignado e informado por **Kevin david Martinez malagon**):
+  - Se creó el archivo de configuración SSH (`~/.ssh/config`) en el host Windows 11 (`DESKTOP-IUL2M0P`).
+  - Se definió el alias `lab-server` apuntando al entorno local y a la llave `ed25519` previamente configurada:
+
+    ```text
+    Host lab-server
+        HostName 127.0.0.1
+        User lab-server
+        Port 2222
+        IdentityFile ~/.ssh/id_ed25519
+    ```
+
+  - Se verificó el inicio de sesión ejecutando únicamente `ssh lab-server` desde PowerShell, sin parámetros adicionales ni contraseña.
+
+- **Despliegue y estabilidad de nodo Mesh (`5 GHz`):**
+  Instalación y validación de un nodo Mesh secundario (repetidor remoto) en banda de `5 GHz` en el punto más estable disponible evitando interferencia cerca de la nevera (registrado en Jira como **KAN-4**, tipo **Epic**, estado **Resuelta**, prioridad **Medium**, asignado e informado por **Kevin david Martinez malagon**):
+  - Se verificaron los indicadores físicos: encendido en verde fijo y enlace de `5 GHz` en naranja continuo.
+  - Se ejecutó prueba de estabilidad (`ping -t` a la puerta de enlace del Mesh): 36 paquetes enviados, 36 recibidos, `0%` de pérdida y tiempos de ida y vuelta de `1 ms` (mínimo), `6 ms` (máximo) y `2 ms` (media).
+  - Se confirmó que el enlace quedó operativo y estable con captura de evidencia adjunta en Jira.
