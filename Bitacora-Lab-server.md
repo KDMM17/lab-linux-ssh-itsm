@@ -51,3 +51,8 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
   - Se verificaron los indicadores físicos: encendido en verde fijo y enlace de `5 GHz` en naranja continuo.
   - Se ejecutó prueba de estabilidad (`ping -t` a la puerta de enlace del Mesh): 36 paquetes enviados, 36 recibidos, `0%` de pérdida y tiempos de ida y vuelta de `1 ms` (mínimo), `6 ms` (máximo) y `2 ms` (media).
   - Se confirmó que el enlace quedó operativo y estable con captura de evidencia adjunta en Jira.
+
+- **Conexión SSH exitosa:**
+  Acceso por clave pública configurado con éxito, permitiendo la administración remota y segura desde Windows hacia la máquina virtual Linux sin necesidad de contraseñas (registrado en Jira como **KAN-5**, tipo **Tarea**, estado **Resuelta**, prioridad **Medium**, asignado e informado por **Kevin david Martinez malagon**):
+  - Se verificó el estado de escucha en el puerto `22` dentro de la máquina virtual, confirmando que el servicio `ssh` está activo y utilizable para la administración segura.
+  - Se validó la etiqueta `ssh` y se adjuntó la evidencia correspondiente en el ticket de Jira.
