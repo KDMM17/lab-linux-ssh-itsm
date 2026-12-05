@@ -56,3 +56,7 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
   Acceso por clave pública configurado con éxito para administración remota y segura desde Windows hacia la máquina virtual Linux sin contraseña (`KAN-5`):
   - Se verificó el estado de escucha en el puerto `22` dentro de la máquina virtual, confirmando que el servicio `ssh` está activo y utilizable para la administración segura.
   - Se validó la etiqueta `ssh` y se adjuntó la evidencia correspondiente en el ticket de Jira.
+
+- **diagnostico y verificación de servicios ssh**
+  Se realizó una verificación completa de los registros de acceso `SSH`, confirmando el estado activo del servicio, validando los inicios de sesión exitosos mediante `llaves criptográficas` y descartando intentos de acceso no autorizados (`KAN-6`).
+  - se realizo la revisión rutinaria del estado y verificación de usuarios y se confirma que la información esta dentro de los parámetros autorizados.
