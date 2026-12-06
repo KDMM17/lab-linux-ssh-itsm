@@ -57,6 +57,10 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
   - Se verificó el estado de escucha en el puerto `22` dentro de la máquina virtual, confirmando que el servicio `ssh` está activo y utilizable para la administración segura.
   - Se validó la etiqueta `ssh` y se adjuntó la evidencia correspondiente en el ticket de Jira.
 
-- **diagnostico y verificación de servicios ssh**
+- **Diagnostico y verificación de servicios ssh**
   Se realizó una verificación completa de los registros de acceso `SSH`, confirmando el estado activo del servicio, validando los inicios de sesión exitosos mediante `llaves criptográficas` y descartando intentos de acceso no autorizados (`KAN-6`).
   - se realizo la revisión rutinaria del estado y verificación de usuarios y se confirma que la información esta dentro de los parámetros autorizados.
+
+- **Refuerzo del sistema de seguridad**
+  se procede a cambiar el puerto `22` utilizado por defecto por el `servidor linux` a un puerto diferente para evitar posibles `aperturas de seguridad` por parte de `entes maliciosos` (`KAN-7`).
+  se realizo el cambio del puerto `22` al `2222` y se desactivo el `PermitRootLogin` para fortalecer el nivel de seguridad. 
