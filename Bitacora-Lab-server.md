@@ -67,3 +67,11 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
 
 - **Resolucion de incidencia en credencial SSH**
   debido a que nuestro servidor Linux se encuentra operando en `VirtualBox` es necesario realizar una reconfiguración manual del puerto invitado al puerto `2222` para que los cambios realizados en el servidor se puedan comunicar con mi servidor Windows a la hora de realizar la conexión ssh (`KAN-7`).
+
+- **Revisión rutinaria estados de cesión en ssh usuario lab-server**
+  verificación de cesión en `ssh` para el usuario `lab-server` (`KAN-8`).
+  se realizo la revisión por medio del comando `sudo tail /var/log/auth.log` y no se encontró ningún registro de  sesiones fallidas o intrusiones por parte de `usuarios maliciosos`.
+
+- **Mantenimiento preventivo y actualización de servidor Linux**
+  `actualizar paquetería` y realizar verificación de estabilidad posterior tras la `actualización`(`KAN-9`).
+  se realizo `respaldo` y `actualización` de la paquetería Linux y se comprobó la correcta `actualización` de los paquetes y que no hayan discrepancias en su totalidad.
