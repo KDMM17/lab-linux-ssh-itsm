@@ -18,3 +18,5 @@ Laboratorio práctico de administración Ubuntu Server (SSH) y gestión de ticke
 se realizo la revisión rutinaria del estado y verificación de usuarios y se confirma que la información esta dentro de los parámetros autorizados.
 - **Refuerzo del sistema de seguridad**
 se procede a cambiar el puerto `22` utilizado por defecto por el `servidor linux` a un puerto diferente para evitar posibles `aperturas de seguridad` por parte de `entes maliciosos` (`KAN-7`).Se realizo el cambio del puerto `22` al `2222` y se desactivo el `PermitRootLogin` para fortalecer el nivel de seguridad. 
+- **Resolucion de incidencia en credencial SSH**
+  debido a que nuestro servidor Linux se encuentra operando en `VirtualBox` es necesario realizar una reconfiguración manual del puerto invitado al puerto `2222` para que los cambios realizados en el servidor se puedan comunicar con mi servidor Windows a la hora de realizar la conexión ssh (`KAN-7`).
