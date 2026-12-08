@@ -19,4 +19,8 @@ se realizo la revisión rutinaria del estado y verificación de usuarios y se co
 - **Refuerzo del sistema de seguridad**
 se procede a cambiar el puerto `22` utilizado por defecto por el `servidor linux` a un puerto diferente para evitar posibles `aperturas de seguridad` por parte de `entes maliciosos` (`KAN-7`).Se realizo el cambio del puerto `22` al `2222` y se desactivo el `PermitRootLogin` para fortalecer el nivel de seguridad. 
 - **Resolucion de incidencia en credencial SSH**
-  debido a que nuestro servidor Linux se encuentra operando en `VirtualBox` es necesario realizar una reconfiguración manual del puerto invitado al puerto `2222` para que los cambios realizados en el servidor se puedan comunicar con mi servidor Windows a la hora de realizar la conexión ssh (`KAN-7`).
+debido a que nuestro servidor Linux se encuentra operando en `VirtualBox` es necesario realizar una reconfiguración manual del puerto invitado al puerto `2222` para que los cambios realizados en el servidor se puedan comunicar con mi servidor Windows a la hora de realizar la conexión ssh (`KAN-7`).
+- **Revisión rutinaria estados de cesión en ssh usuario lab-server**
+verificación de cesión en `ssh` para el usuario `lab-server` (`KAN-8`).se realizo la revisión por medio del comando `sudo tail /var/log/auth.log` y no se encontró ningún registro de  sesiones fallidas o intrusiones por parte de `usuarios maliciosos`.
+- **Mantenimiento preventivo y actualización de servidor Linux**
+`actualizar paquetería` y realizar verificación de estabilidad posterior tras la `actualización`(`KAN-9`). se realizo `respaldo` y `actualización` de la paquetería Linux y se comprobó la correcta `actualización` de los paquetes y que no hayan discrepancias en su totalidad.
