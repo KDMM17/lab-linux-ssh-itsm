@@ -77,5 +77,5 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
   se realizo `respaldo` y `actualización` de la paquetería Linux y se comprobó la correcta `actualización` de los paquetes y que no hayan discrepancias en su totalidad.
 
 - **configuración de firewall UFW**
-  configuración y activación de UFW en lab-server para filtrar trafico entrante, asegurando el acceso SSH por el puerto 2222(`KAN-10`).
+  configuración y activación de `UFW` en `lab-server` para filtrar trafico entrante, asegurando el acceso `SSH` por el puerto`2222` (`KAN-10`).
   se configuro el uso del `firewall UFW` por medio del comando `sudo ufw allow 2222/tcp`  y se activo usando el comando  `sudo ufw enable` se verifico el cambio por medio de `sudo ufw status` y para confirmar que no se eliminaran los cambios al reiniciarse el equipo se uso el comando `sudo reboot` para reiniciar el `servidor` y verificar que siguiera operativa la configuración de `firewall UFW` por medio del `comando ufw status`.
