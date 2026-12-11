@@ -79,3 +79,13 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
 - **configuración de firewall UFW**
   configuración y activación de `UFW` en `lab-server` para filtrar trafico entrante, asegurando el acceso `SSH` por el puerto`2222` (`KAN-10`).
   se configuro el uso del `firewall UFW` por medio del comando `sudo ufw allow 2222/tcp`  y se activo usando el comando  `sudo ufw enable` se verifico el cambio por medio de `sudo ufw status` y para confirmar que no se eliminaran los cambios al reiniciarse el equipo se uso el comando `sudo reboot` para reiniciar el `servidor` y verificar que siguiera operativa la configuración de `firewall UFW` por medio del `comando ufw status`.
+
+- **centralización de registros de evento del sistema con journald **
+  asegurar la observabilidad y la seguridad centralizando las `bitácoras`. En la descripción, configurando `systemd-journald` para reenviar los eventos del sistema a un `servidor externo` en tiempo real (`KAN-11`).
+  Se realizó la configuración del servicio `systemd-journald` para que envíe automáticamente los `registros de eventos`, garantizando un seguimiento confiable ante posibles pérdidas de datos en el `servidor`. Una vez aplicado el cambio, se reinició el servicio para asegurar la correcta persistencia de la configuración.
+
+
+
+
+
+
