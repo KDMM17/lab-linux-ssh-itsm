@@ -84,7 +84,7 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
   asegurar la observabilidad y la seguridad centralizando las `bitácoras`. En la descripción, configurando `systemd-journald` para reenviar los eventos del sistema a un `servidor externo` en tiempo real (`KAN-11`).
   Se realizó la configuración del servicio `systemd-journald` para que envíe automáticamente los `registros de eventos`, garantizando un seguimiento confiable ante posibles pérdidas de datos en el `servidor`. Una vez aplicado el cambio, se reinició el servicio para asegurar la correcta persistencia de la configuración.
 
--**configuring persistent loggin**
+- **configuring persistent loggin**
 configure the `system logging` and verify `module` parameters (`KAN-12`).
 verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` module verified logs end activity.
 
