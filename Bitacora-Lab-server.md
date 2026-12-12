@@ -86,7 +86,7 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
 
 - **configuring persistent loggin**
 configure the `system logging` and verify `module` parameters (`KAN-12`).
-verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` module verified logs end activity.
+verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` module verified: logs end activity.
 
 
 
