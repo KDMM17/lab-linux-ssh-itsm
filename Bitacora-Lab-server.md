@@ -92,5 +92,5 @@ verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` m
 verify `server` status and updates,create `labuser` account and grant `sudo privileges`,disable root login via `ssh` and restart service (`KAN-13`).
 verify: status and updates 
 creation: `labuser` account
-verfied: configuration `ActiveRoot`.
+verified: configuration `ActiveRoot`.
 
