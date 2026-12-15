@@ -30,3 +30,8 @@ configuración y activación de `UFW` en `lab-server` para filtrar trafico entra
 asegurar la observabilidad y la seguridad centralizando las `bitácoras`. En la descripción, configurando `systemd-journald` para reenviar los eventos del sistema a un `servidor externo` en tiempo real (`KAN-11`).  Se realizó la configuración del servicio `systemd-journald` para que envíe automáticamente los `registros de eventos`, garantizando un seguimiento confiable ante posibles pérdidas de datos en el `servidor`. Una vez aplicado el cambio, se reinició el servicio para asegurar la correcta persistencia de la configuración.
 - **configuring persistent loggin**
 configure the `system logging` and verify `module` parameters (`KAN-12`).Verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` module verified: logs end activity.
+- **server ssh hardening and user configuration**
+verify `server` status and updates,create `labuser` account and grant `sudo privileges`,disable root login via `ssh` and restart service (`KAN-13`).
+verify: status and updates 
+creation: `labuser` account
+verified: configuration `ActiveRoot`.
