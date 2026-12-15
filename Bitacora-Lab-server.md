@@ -88,5 +88,9 @@ Una vez alistados los equipos y entornos, se procede con la configuración del s
 configure the `system logging` and verify `module` parameters (`KAN-12`).
 verify: dependencies  `systemd-journald`.Identified `driver` error in `vmwgfx` module verified: logs end activity.
 
-
+- **server ssh hardening and user configuration**
+verify `server` status and updates,create `labuser` account and grant `sudo privileges`,disable root login via `ssh` and restart service (`KAN-13`).
+verify: status and updates 
+creation: `labuser` account
+verfied: configuration `ActiveRoot`.
 
