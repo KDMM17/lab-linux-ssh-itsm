@@ -35,3 +35,5 @@ verify `server` status and updates,create `labuser` account and grant `sudo priv
 verify: status and updates 
 creation: `labuser` account
 verified: configuration `ActiveRoot`.
+- **Installed Fail2Ban to harden security protocols**
+isntalling `fail2ban` end configuration parameters(`KAN-14`).Installed `Fail2Ban` and enforced baseline policy: `MaxRetry` set to three, `FindTime` to ten minutes, and `BanTime` to one hour.
