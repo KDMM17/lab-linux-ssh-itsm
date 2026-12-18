@@ -37,3 +37,6 @@ creation: `labuser` account
 verified: configuration `ActiveRoot`.
 - **Installed Fail2Ban to harden security protocols**
 isntalling `fail2ban` end configuration parameters(`KAN-14`).Installed `Fail2Ban` and enforced baseline policy: `MaxRetry` set to three, `FindTime` to ten minutes, and `BanTime` to one hour.
+- **installation and configuration fail2ban**
+  verify and configure the parameters of `fail2ban`(`KAN-15`).
+  installed and verified  the `fail2ban` configuration  applied  the new `security parameters`.
