@@ -101,3 +101,8 @@ verified: configuration `ActiveRoot`.
 - **installation and configuration fail2ban**
   verify and configure the parameters of `fail2ban`(`KAN-15`).
   installed and verified  the `fail2ban` configuration  applied  the new `security parameters`.
+
+- **hardening and auditing server ssh**
+  define `cybersecuryti` rulers and protocls  for hearding to prevent malicious attacks(`KAN-16`).
+  set `PasswordAuthentication` no and `usePAM` no  restart the service to apply configuration we proceed to install the auditd program  and configure audit rule for `ssh` checks and `sudo` permissions. 
+
