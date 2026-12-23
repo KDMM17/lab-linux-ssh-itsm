@@ -106,3 +106,6 @@ verified: configuration `ActiveRoot`.
   define `cybersecuryti` rulers and protocls  for hearding to prevent malicious attacks(`KAN-16`).
   set `PasswordAuthentication` no and `usePAM` no  restart the service to apply configuration we proceed to install the auditd program  and configure audit rule for `ssh` checks and `sudo` permissions. 
 
+- **audit and report cibersecurity verification**
+  analyze and  report `security logs`(`KAN-17`).
+  verified status service and filter `account stuatus access`  and `evidencing access` failures for ip `<SOURCE-IP>`. 
